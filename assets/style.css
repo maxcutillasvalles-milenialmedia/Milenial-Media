@@ -32,3 +32,26 @@ h2{font-size:1.6rem;margin-top:2.2rem}.article h2{border-left:4px solid var(--re
 footer{border-top:1px solid var(--border);padding:2rem 1.25rem;text-align:center;color:var(--muted);font-size:.9rem}
 .landing{text-align:center;padding-top:18vh}.langchoice{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;background:none;border:none;position:static}
 @media(max-width:640px){nav{gap:.7rem}nav a{font-size:.75rem}}
+.topbar{border-top:3px solid var(--red)}
+.masthead{display:flex;align-items:stretch;padding:0;text-align:left;background:#fff;overflow:hidden}
+.mast-logo{flex:0 0 30%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1.2rem .8rem;background:#fff;color:#000;text-align:center}
+.logo{font-size:clamp(2.4rem,6vw,4rem);line-height:1;letter-spacing:-.08em}
+.mm-black{color:#000}.mm-red{color:var(--red)}
+.wordmark{color:#000;font-weight:900;letter-spacing:.06em;text-decoration:none;font-size:clamp(1rem,2.6vw,1.5rem)}
+.mast-logo .tagline{color:#222;font-style:normal;font-weight:700;font-size:.9rem}
+.mast-banner{flex:1;min-width:0;height:auto;object-fit:cover;max-height:300px}
+nav{justify-content:flex-start}
+.badge-marvel{background:var(--red);color:#fff;padding:.05em .35em;border-radius:.15em}
+.badge-dc{background:#0476f2;color:#fff;padding:.05em .35em;border-radius:.15em}
+.badge-rumor{background:#b8860b;color:#1a1200}
+.hero-grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--border)}
+.hero{padding:0;border:none}
+.hero-img,.card-img{width:100%;height:auto;border-radius:14px;display:block}
+.card-img{aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.caption{color:var(--muted);font-size:.78rem;margin:.35rem 0}
+.sidebar{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:1.2rem;height:fit-content}
+.side-list{list-style:none;padding:0}.side-list li{margin:.9rem 0}
+.side-list a{color:#fff;text-decoration:none;font-weight:700}.side-list a:hover{color:#ff5a5f}
+.tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.2rem}
+#search{background:var(--panel);border:1px solid var(--border);border-radius:999px;color:#fff;padding:.55rem 1.1rem;min-width:220px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.masthead{flex-direction:column}.mast-logo{flex:none}.mast-banner{max-height:200px}}

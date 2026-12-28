@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://milenialmedia.example/sitemap.xml
+Sitemap: https://milenial-media.com/sitemap.xml
