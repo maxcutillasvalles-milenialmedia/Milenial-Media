@@ -55,3 +55,15 @@ nav{justify-content:flex-start}
 .tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.2rem}
 #search{background:var(--panel);border:1px solid var(--border);border-radius:999px;color:#fff;padding:.55rem 1.1rem;min-width:220px}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.masthead{flex-direction:column}.mast-logo{flex:none}.mast-banner{max-height:200px}}
+
+.month{margin-top:2.4rem}.month h2{border-left:4px solid var(--red);padding-left:.7rem}
+.cal-entry{display:flex;gap:1rem;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:1rem 1.2rem;margin:.8rem 0;align-items:flex-start}
+.datebadge{flex:0 0 64px;text-align:center;background:#000;border:1px solid var(--border);border-radius:10px;padding:.5rem 0}
+.datebadge .d{font-size:1.5rem;font-weight:900;line-height:1}.datebadge .m{font-size:.7rem;letter-spacing:.15em;color:var(--muted);text-transform:uppercase}
+.cal-entry h3{margin:.1rem 0 .3rem}.cal-entry p{margin:.2rem 0;color:#d8d8e0}
+.chip{display:inline-block;padding:.12rem .6rem;border-radius:999px;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--border);background:#000}
+.chip.cinema{color:#ff8a8e}.chip.series{color:#8ec5ff}.chip.comics{color:#ffd166}.chip.gaming{color:#7bf1a8}.chip.esdeveniments{color:#d0a2ff}
+.source{color:var(--muted);font-size:.82rem}.clash{border-color:var(--red);background:#18090b}
+.empty{border:1px dashed var(--border);border-radius:14px;padding:1rem 1.2rem;color:var(--muted)}
+nav a[aria-current]{color:#ff5a5f}
+@media(max-width:640px){.cal-entry{flex-direction:column}}
